@@ -1,0 +1,45 @@
+{
+  "name": "opencode-gemini-oauth",
+  "version": "1.0.0",
+  "description": "OpenCode plugin for Google Gemini OAuth authentication (Antigravity)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "dev": "tsup src/index.ts --format esm --dts --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "gemini",
+    "google",
+    "oauth",
+    "antigravity"
+  ],
+  "author": "Marquinho",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Marquinho/opencode-gemini-oauth"
+  },
+  "dependencies": {
+    "open": "^10.1.0"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "^1.0.182",
+    "@types/node": "^22.10.2",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist"
+  ]
+}
